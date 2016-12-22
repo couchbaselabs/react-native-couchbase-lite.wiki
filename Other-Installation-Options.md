@@ -1,3 +1,34 @@
+* [From source](#from-source)
+* [Install manually](#install-manually)
+
+## From source
+
+To install the plugin from the master branch of this repository, run the following.
+
+1. Clone the repository.
+
+  ```bash
+  git clone https://github.com/couchbaselabs/react-native-couchbase-lite.git
+  ```
+
+2. From your existing React Native project, run.
+
+  ```bash
+  npm install <path_to_react-native-couchbase-lite_repository>
+  ```
+
+3. Link the native files to your existing React Native project.
+
+  ```bash
+  react-native link react-native-couchbase-lite
+  ```
+
+  ### iOS only
+
+  Download the Couchbase Lite iOS SDK from [here](http://www.couchbase.com/nosql-databases/downloads#) and drag **CouchbaseLite.framework**, **CouchbaseLiteListener.framework**, **CBLRegisterJSViewCompiler.h**, **libCBLJSViewCompiler.a** in the Xcode project.
+
+  ![](http://cl.ly/image/3Z1b0n0W0i3w/sdk.png)
+
 ## Install manually
 
 ### iOS (react-native init)
