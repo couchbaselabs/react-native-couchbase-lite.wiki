@@ -3,31 +3,33 @@
 
 ## From source
 
-To install the plugin from the master branch of this repository, run the following.
+You may prefer to clone this repo and use it in your project instead of using what is published on npm. The steps below describe how to do that.
 
-1. Clone the repository.
+1. Create a new React Native project.
 
-  ```bash
-  git clone https://github.com/couchbaselabs/react-native-couchbase-lite.git
-  ```
+    ```bash
+    # Update react-native-cli
+    npm install -g react-native-cli
+    # Create a new project
+    react-native init MyApp
+    # Start the RN server
+    cd MyApp
+    react-native start
+    ```
 
-2. From your existing React Native project, run.
+2. Install the react-native-couchbase-mobile module relatively to the root of this repo.
 
-  ```bash
-  npm install <path_to_react-native-couchbase-lite_repository>
-  ```
+    ```bash
+    npm install ./../
+    ```
 
-3. Link the native files to your existing React Native project.
+3. Link it with your **MyApp** project.
 
-  ```bash
-  react-native link react-native-couchbase-lite
-  ```
+    ```bash
+    rnpm link react-native-couchbase-lite
+    ```
 
-  ### iOS only
-
-  Download the Couchbase Lite iOS SDK from [here](http://www.couchbase.com/nosql-databases/downloads#) and drag **CouchbaseLite.framework**, **CouchbaseLiteListener.framework**, **CBLRegisterJSViewCompiler.h**, **libCBLJSViewCompiler.a** in the Xcode project.
-
-  ![](http://cl.ly/image/3Z1b0n0W0i3w/sdk.png)
+4. Follow [those steps in the README](https://github.com/couchbaselabs/react-native-couchbase-lite#ios) to add the remaining dependencies for iOS and Android.
 
 ## Install manually
 
